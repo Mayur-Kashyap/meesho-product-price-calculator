@@ -1,0 +1,76 @@
+body {
+    height: 100vh;
+  font-family: Arial, sans-serif;
+  width: 280px;
+  padding-top: 0px;
+  padding-left: 0px;
+  background: #fefff4;
+  color: #333;
+}
+
+.all{
+     width: 300px;
+    padding: 20px;             /* space inside the box */
+    margin: 10px;              /* space outside the box */
+    border: 2px solid #333;    /* border around the box */
+    border-radius: 10px;       /* rounded corners */
+    background-color: #ffffff; /* green background */
+    color: rgb(255, 0, 140);              /* text color */
+    text-align: center;        /* center text inside */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* shadow effect */
+    font-weight: 700;
+    text-decoration: underline 2px  ;
+
+}
+h2 {
+  color: #d61f69;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  border: 1px solid black   ;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  background: #d61f69;
+  color: white;
+  padding: 8px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b91a5b;
+}
+.chart{
+    
+}
+/* Styling for pie chart */
+canvas {
+  margin-top: 30px;
+  width: 100% !important; /* Ensure the canvas fits */
+  max-width: 300px; /* Restrict the width of the chart */
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Slight shadow for aesthetics */
+}
+
+#result {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #b91a5b;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meesho Profit Calculator</title>
+    <link rel="stylesheet" href="popup.css">
+
+</head>
+
+<body>
+    <div class="all">
+        <h2>Meesho Profit Calculator</h2>
+
+        <label>Product Cost (₹):</label>
+        <input type="number" id="cost" placeholder="Enter cost price">
+
+        <label>Selling Price (₹):</label>
+        <input type="number" id="selling" placeholder="Enter selling price">
+
+        <label>Delivery Charge (₹):</label>
+        <input type="number" id="delivery" placeholder="0" value="0">
+
+        <label>Ads spent (₹):</label>
+        <input type="number" id="ads" placeholder="0" value="0">
+
+        <button id="calculate">Calculate Profit</button>
+        <div class="chart">
+            <canvas id="profitChart" width="300" height="300"></canvas>
+        </div>
+
+
+
+        <h3 id="result">Profit: ₹0</h3>
+    </div>
+    <script src="chart.js"></script>    
+    <script src="popup.js"></script>
+    
+</body>
+
+</html>
